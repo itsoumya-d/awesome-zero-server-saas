@@ -49,7 +49,7 @@
 
 ---
 
-© 2024-2026 Soumya Debnath. Business Source License 1.1 (BSL 1.1).
+© 2024-2026 Soumya Debnath. MIT License.
 
 ## 🛡️ Architecture & DX Guardrails Engine
 
